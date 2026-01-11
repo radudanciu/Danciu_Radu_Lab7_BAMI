@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Danciu_Radu_Lab2_BAMI/Danciu_Radu_Lab2_BAMI.csproj" />
+  <Project Path="GrpcCustomersService/GrpcCustomersService.csproj" Id="dc670f18-32c4-4df1-8006-1a760fc5c0c0" />
+</Solution>
